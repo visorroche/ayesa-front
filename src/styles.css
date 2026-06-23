@@ -1,0 +1,24 @@
+/* You can add global styles to this file, and also import other style files */
+@import 'viewerjs/dist/viewer.css';
+
+@font-face {
+  font-family: 'Aptos';
+  src: url('assests/fonts/aptos-semibold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Aptos Light';
+  src: url('assests/fonts/aptos-light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+}
+
+* {
+  font-family: 'Aptos', Arial, sans-serif;
+}
+
+body {
+  font-family: 'Aptos', Arial, sans-serif;
+}
